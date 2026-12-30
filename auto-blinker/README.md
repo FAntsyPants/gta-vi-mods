@@ -1,4 +1,4 @@
-# Auto Blinker 1.0.1
+# Auto Blinker 1.0.2
 
 Turns on your car's left or right blinker when a turn is coming up on your GPS route, and turns it
 off once you are through. With no route set, it does nothing.
@@ -8,7 +8,7 @@ It follows the route line the game draws, for map waypoints and for mission rout
 ## Requirements
 
 - GTA VI 1.0.2.1. Other versions will not work.
-- VISE (VI Script Extender) with Luau scripts. Tested with VISE 1.2.0 on PengVIn (Linux).
+- VISE (VI Script Extender) with Luau scripts. Tested with VISE 1.2.2 on PengVIn (Linux).
   Other VISE versions and runners are untested.
 
 ## Install

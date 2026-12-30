@@ -1,5 +1,5 @@
 -- Auto Blinker: signals the turns on your GPS route for you.
--- Version 1.0.1. Made for GTA VI 1.0.2.1, tested with VISE 1.2.0 on PengVIn.
+-- Version 1.0.2. Made for GTA VI 1.0.2.1, tested with VISE 1.2.2 on PengVIn.
 --
 -- Reads the route line the game itself draws, finds the next real turn on it, and switches the
 -- car's own left or right indicator on until you are through it. No route, no signal.
